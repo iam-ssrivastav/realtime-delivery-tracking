@@ -1,7 +1,0 @@
-com/example/tracking/repository/DeliveryHistoryRepository.class
-com/example/tracking/model/DeliveryHistory.class
-com/example/tracking/config/WebSocketConfig.class
-com/example/tracking/TrackingApplication.class
-com/example/tracking/model/DeliveryLocation.class
-com/example/tracking/controller/TrackingController.class
-com/example/tracking/controller/HistoryController.class
